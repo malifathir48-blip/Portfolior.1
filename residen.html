@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Luxury Residence | Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="residen.css">
+
+  <!-- LOGO -->
+  <link rel="icon" sizes="32x32" href="logo.png">
+  <link rel="icon" sizes="16x16" href="logo.png">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* =========================================================
+       PREMIUM PARALLAX EFFECT STYLES
+    ========================================================== */
+    .project-img-container {
+      overflow: hidden;
+      border-radius: 25px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+      position: relative;
+      transform: translateZ(0); /* Hardware acceleration */
+    }
+    .project-img-spec {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.15); /* Perbesar agar tidak ada ruang kosong saat bergerak */
+      transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); /* Efek smooth lag */
+      will-change: transform;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================================================
+       NAVBAR
+  ========================================================== -->
+  <nav class="navbar">
+
+    <div class="nav-logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+
+    <ul class="nav-links">
+
+         <li>
+        <a href="#top">Top(↑)</a>
+      </li>
+      <li>
+        <a href="#projects">Projects</a>
+      </li>
+
+      <li>
+        <a href="#standards">Standards</a>
+      </li>
+
+      <li>
+        <a href="#contact">Contact</a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+  <!-- =========================================================
+       BACK BUTTON
+  ========================================================== -->
+  <a href="index.html" class="back-btn">
+    ← Back
+  </a>
+
+  <!-- =========================================================
+       MAIN CONTENT
+  ========================================================== -->
+  <main>
+
+    <!-- =========================================================
+         PROJECT INFO
+    ========================================================== -->
+    <div class="project-info">
+
+      <span class="project-label">
+        Luxury Residence
+      </span>
+
+      <h1 class="project-title">
+            3 Storey Modern Private Residence
+      </h1>
+
+      <div class="project-meta">
+
+        <div class="meta-box">
+          <h4>Role</h4>
+          <p>Architectural,Structural & MEP Designer</p>
+        </div>
+
+        <div class="meta-box">
+          <h4>Tools</h4>
+          <p>Revit,Enscape</p>
+        </div>
+
+        <div class="meta-box">
+          <h4>Year</h4>
+          <p>2026</p>
+        </div>
+
+      </div>
+
+      <p class="project-description">
+        A self-developed 3-storey residential BIM project demonstrating an integrated workflow across architectural, structural, and MEP disciplines. The project emphasizes 3D spatial coordination, clash detection, and comprehensive modeling using Revit to ensure constructability and precision.
+  </p>
+
+    </div>
+
+    <!-- =========================================================
+         PROJECTS
+    ========================================================== -->
+    <div id="projects">
+
+      <!-- PROJECT 01 -->
+      <section class="project-section">
+
+        <div class="project-text-frame">
+
+          <h2 class="section-main-title">
+             ROCKBAR COMMERCIAL PROJECT
+          </h2>
+
+          <h3>LIGHTING INSTALLATION & LAYOUT DESIGN</h3>
+
+          <p>
+             This project involves lighting installation layout design and coordination for the Rockbar commercial facility. The scope includes indoor lighting distribution, switching control layout, emergency lighting, and exit signage positioning to ensure functional illumination, safety compliance, and efficient electrical installation on site.
+          </p>
+
+          <ul class="project-features">
+            <li>Interior Lighting Layout Coordination</li>
+            <li>Switching & Control System Layout</li>
+            <li>Emergency Lighting & Exit Signage Design</li>
+          </ul>
+
+        </div>
+
+        <div class="project-img-container">
+          <img src="peneranganrockbar.png"
+            alt="Lobby Spatial Coordination"
+            class="project-img-spec">
+        </div>
+
+      </section>
+
+      <!-- PROJECT 02 -->
+      <section class="project-section">
+
+        <div class="project-text-frame">
+
+          <h2 class="section-main-title">
+            ROCKBAR COMMERCIAL PROJECT
+          </h2>
+
+          <h3>KITCHEN GAS INSTALLATION LAYOUT DESIGN</h3>
+
+          <p>
+            This project involves kitchen gas installation layout design for the Rockbar commercial kitchen area. The scope includes gas pipeline routing, connection to cooking equipment, valve placement, and safety control integration to ensure safe and efficient gas distribution within the kitchen operational zone.
+          </p>
+
+          <ul class="project-features">
+            <li>Gas Pipeline Routing Coordination</li>
+            <li>Cooking Equipment Connection Layout</li>
+            <li>Manual Shut-off Valve & Safety Control Positioning</li>
+          </ul>
+
+        </div>
+
+        <div class="project-img-container">
+          <img src="gasrockbar.png"
+            alt="HVAC Distribution"
+            class="project-img-spec">
+        </div>
+
+      </section>
+
+      <!-- PROJECT 03 -->
+      <section class="project-section">
+
+        <div class="project-text-frame">
+
+          <h2 class="section-main-title">
+            ROCKBAR COMMERCIAL PROJECT
+          </h2>
+
+          <h3>VENTILATION & AIR CONDITIONING INSTALLATION DESIGN</h3>
+
+          <p>
+             This project involves ventilation and air conditioning installation layout design for the Rockbar commercial facility. The scope includes air distribution routing, ducting layout coordination, air supply and return systems, and equipment positioning to ensure proper indoor air circulation and thermal comfort.
+          </p>
+
+          <ul class="project-features">
+            <li>Air Duct Routing Coordination</li>
+            <li>Supply & Return Air System Layout</li>
+            <li>Ventilation Equipment Placement (AHU / Exhaust)</li>
+          </ul>
+
+        </div>
+
+        <div class="project-img-container">
+          <img src="vacrockbar.png"
+            alt="Electrical System"
+            class="project-img-spec">
+        </div>
+
+      </section>
+
+      <!-- PROJECT 04 -->
+      <section class="project-section">
+
+        <div class="project-text-frame">
+
+          <h2 class="section-main-title">
+            ROCKBAR COMMERCIAL PROJECT
+          </h2>
+
+          <h3>LIGHTNING PROTECTION SYSTEM (AIR TERMINAL / ROD DETAIL)</h3>
+
+          <p>
+           This project involves lightning protection system detailing for the Rockbar commercial facility. The scope includes air terminal (lightning rod) placement, down conductor routing, and grounding system coordination to ensure safe dissipation of lightning energy in accordance with standard protection practices.
+          </p>
+
+          <ul class="project-features">
+            <li>Air Terminal (Lightning Rod) Installation Detail</li>
+            <li>Down Conductor Routing Layout</li>
+            <li>Earthing / Grounding System Coordination</li>
+          </ul>
+
+        </div>
+
+        <div class="project-img-container">
+          <img src="petirrockbar.png"
+            alt="Electrical System"
+            class="project-img-spec">
+        </div>
+
+      </section>
+
+
+      <!-- PROJECT 05 -->
+      <section class="project-section">
+
+        <div class="project-text-frame">
+
+          <h2 class="section-main-title">
+            ROCKBAR COMMERCIAL PROJECT
+          </h2>
+
+          <h3>SOUND SYSTEM INSTALLATION DESIGN</h3>
+
+          <p>
+            This project involves sound system installation design for the Rockbar commercial facility. The scope includes speaker placement layout, audio coverage distribution, cabling routing, and equipment positioning to ensure balanced sound performance across the venue.
+          </p>
+
+          <ul class="project-features">
+            <li>Speaker Placement & Coverage Layout</li>
+            <li>Audio Signal Cable Routing Coordination</li>
+            <li>Amplifier & Audio Equipment Positioning</li>
+          </ul>
+
+        </div>
+
+        <div class="project-img-container">
+          <img src="farocbar.png"
+            alt="Electrical System"
+            class="project-img-spec">
+        </div>
+
+      </section>
+
+
+      <!-- PROJECT 06 -->
+      <section class="project-section">
+
+        <div class="project-text-frame">
+
+          <h2 class="section-main-title">
+            ROCKBAR COMMERCIAL PROJECT
+          </h2>
+
+          <h3>PARTIAL POWER OUTLET INSTALLATION DESIGN</h3>
+
+          <p>
+            This project involves partial electrical outlet installation design for the Rockbar commercial facility. The scope includes power socket layout, load distribution planning, and wiring coordination for general power outlets supporting operational and service areas within the venue.
+          </p>
+
+          <ul class="project-features">
+            <li>Power Socket Layout Coordination</li>
+            <li>Electrical Load Distribution for Outlets</li>
+            <li>Wiring Routing & Connection Planning</li>
+          </ul>
+
+        </div>
+
+        <div class="project-img-container">
+          <img src="stkrockbar.png"
+            alt="Electrical System"
+            class="project-img-spec">
+        </div>
+
+      </section>
+
+
+    </div>
+
+    <!-- =========================================================
+     ENGINEERING STANDARDS
+========================================================== -->
+<section id="standards" class="engineering-standards">
+
+  <h2 class="standards-title">
+    INDUSTRY STANDARDS & REFERENCES
+  </h2>
+
+  <div class="standards-grid">
+
+    <!-- MECHANICAL -->
+    <div class="standard-card">
+
+      <div class="standard-icon">
+        ⚙️
+      </div>
+
+      <h3>Mechanical</h3>
+
+      <h4>ASHRAE / NFPA 54</h4>
+
+      <p>
+        HVAC ventilation and air conditioning systems were designed based on ASHRAE standards,
+        including air distribution, duct routing, and installation coordination.
+        Kitchen gas installation was developed in accordance with NFPA 54 for safe gas pipeline
+        routing and shut-off control systems.
+      </p>
+
+    </div>
+
+    <!-- ELECTRICAL -->
+    <div class="standard-card">
+
+      <div class="standard-icon">
+        ⚡
+      </div>
+
+      <h3>Electrical & ELV</h3>
+
+      <h4>IEC / PUIL</h4>
+
+      <p>
+        Electrical systems including lighting installation, power outlet distribution,
+        distribution board (DB) design, and ELV systems such as sound installation
+        were developed in compliance with IEC standards and PUIL regulations.
+      </p>
+
+    </div>
+
+    <!-- SPECIAL SYSTEM -->
+    <div class="standard-card">
+
+      <div class="standard-icon">
+        🌩️
+      </div>
+
+      <h3>Special Systems</h3>
+
+      <h4>IEC 62305</h4>
+
+      <p>
+        Lightning protection system design including air terminals, down conductors,
+        and grounding systems was developed in accordance with IEC 62305 standards
+        to ensure effective lightning safety protection for the building structure.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+    <!-- =========================================================
+         CONTACT
+    ========================================================== -->
+    <section id="contact" class="contact-section">
+
+      <span class="contact-label">
+        LET'S BUILD THE FUTURE
+      </span>
+
+      <h2 class="contact-title">
+        TECHNICAL QUESTIONS?
+      </h2>
+
+      <p class="contact-description">
+        Engineering Precision & Digital Innovation
+      </p>
+
+      <div class="contact-links">
+
+        <a href="https://linkedin.com/in/m-ali-fathir" target="_blank">
+
+          <i class="fa-brands fa-linkedin"></i>
+
+          linkedin.com/in/m-ali-fathir
+
+        </a>
+
+        <a href="https://wa.me/6283134461161" target="_blank">
+
+          <i class="fa-brands fa-whatsapp"></i>
+
+          +62 831 3446 1161
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       JAVASCRIPT
+  ========================================================== -->
+  <script>
+
+    /* =========================================================
+       BACK BUTTON HIDE/SHOW
+    ========================================================== */
+    let lastScroll = 0;
+
+    const backBtn =
+      document.querySelector(".back-btn");
+
+    window.addEventListener("scroll", () => {
+
+      let currentScroll =
+        window.scrollY || window.pageYOffset;
+
+      if(currentScroll < 0)
+        currentScroll = 0;
+
+      if(currentScroll <= 20){
+
+        backBtn.style.transform =
+          "translateY(0)";
+
+        backBtn.style.opacity = "1";
+
+        lastScroll = currentScroll;
+
+        return;
+      }
+
+      if(Math.abs(currentScroll - lastScroll) < 10)
+        return;
+
+      if(currentScroll > lastScroll){
+
+        backBtn.style.transform =
+          "translateY(-80px)";
+
+        backBtn.style.opacity = "0";
+
+      } else {
+
+        backBtn.style.transform =
+          "translateY(0)";
+
+        backBtn.style.opacity = "1";
+      }
+
+      lastScroll = currentScroll;
+
+    });
+
+    /* =========================================================
+       NAVBAR HIDE/SHOW
+    ========================================================== */
+    let lastNavbarScroll = 0;
+
+    const navbar =
+      document.querySelector(".navbar");
+
+    window.addEventListener("scroll", function(){
+
+      let scrollTop =
+        window.pageYOffset ||
+        document.documentElement.scrollTop;
+
+      if(scrollTop > lastNavbarScroll){
+
+        /* SCROLL DOWN */
+        navbar.style.top = "-120px";
+
+      } else {
+
+        /* SCROLL UP */
+        navbar.style.top = "20px";
+
+      }
+
+      lastNavbarScroll = scrollTop;
+
+    });
+
+    /* =========================================================
+       PREMIUM PARALLAX EFFECT ON SCROLL
+    ========================================================== */
+    const parallaxImages = document.querySelectorAll(".project-img-spec");
+
+    window.addEventListener("scroll", () => {
+      let windowHeight = window.innerHeight;
+
+      parallaxImages.forEach(img => {
+        let container = img.parentElement;
+        let rect = container.getBoundingClientRect();
+
+        if (rect.top < windowHeight && rect.bottom > 0) {
+          let scrollPercent = (rect.top / windowHeight) - 0.5;
+          let yPos = scrollPercent * 60; // Intensitas pergerakan (60px)
+          img.style.transform = `scale(1.15) translateY(${yPos}px)`;
+        }
+      });
+    });
+
+  </script>
+
+</body>
+</html>
